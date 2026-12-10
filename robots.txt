@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rj-prime-digital-service.vercel.app/sitemap.xml
